@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the accompanying manuscript and identify the data release version."
+title: "Noncommutative curvature and phase structure: numerical results and analysis"
+type: dataset
+authors:
+  - family-names: Prekrat
+    given-names: Dragan
+  - family-names: Tekel
+    given-names: Juraj
+version: "v1"
+license: CC-BY-4.0
